@@ -5,18 +5,18 @@
     "email": "29712567+johnisanerd@users.noreply.github.com"
   },
   "metadata": {
-    "description": "Collect Yandex search results in bulk with per-result billing using the Apify Yandex Search Actor.",
-    "version": "1.0.0"
+    "description": "Collect Yandex search results in bulk with the Apify Scrape Yandex Actor.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "apify-yandex-scraper-bulk-serp",
       "source": "./apify-yandex-scraper-bulk-serp",
       "skills": "./",
-      "description": "Run a keyword list through Yandex across 6 domains, 19 languages, and any lr region, and get structured organic, ads, knowledge graph, and inline media results billed per item.",
+      "description": "Run a keyword list through Yandex across 6 domains, 19 languages, and any lr region, and get structured organic, ads, knowledge graph, and inline media results, billed per run and per page.",
       "keywords": ["apify", "yandex", "scraper", "serp", "bulk", "search-data", "russia", "mcp", "claude"],
       "category": "data-extraction",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
